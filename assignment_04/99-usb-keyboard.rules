@@ -1,0 +1,7 @@
+# USB Keyboard Hotplug Detection
+# Author: Cecile Duffaut
+# Assignment 04 - Little Penguin
+
+# Log when keyboard event is triggered
+SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_KEYBOARD}=="1", \
+  RUN+="/bin/sh -c 'echo [$(date +\"%Y-%m-%d %H:%M:%S\")] USB Keyboard event triggered: %k >> /tmp/usb_keyboard.log'"

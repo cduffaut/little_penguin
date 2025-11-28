@@ -1,0 +1,26 @@
+=== Assignment 05 - Misc Device /dev/fortytwo Test ===
+
+1. Chargement du module:
+[10193.709624] fortytwo: Device registered at /dev/fortytwo
+
+2. Vérification du device créé:
+crw-rw-rw- 1 root root 10, 122 oct.  20 14:45 /dev/fortytwo
+
+3. Test READ (doit retourner le login):
+Résultat: cduffaut
+
+4. Test WRITE avec login correct:
+✓ Write réussi (status 0)
+[10194.741352] fortytwo: Correct login!
+
+5. Test WRITE avec login incorrect:
+✓ Write refusé comme attendu (status != 0)
+[10194.749368] fortytwo: Invalid login!
+
+6. Déchargement du module:
+[10194.760101] fortytwo: Device unregistered
+
+7. Vérification que le device a disparu:
+✓ /dev/fortytwo n'existe plus
+
+=== Tous les tests réussis ! ===

@@ -1,0 +1,29 @@
+=== Assignment 04 - USB Keyboard Hotplug Test ===
+
+1. Vérification du module compilé:
+filename:       /home/cduffaut/little_penguin/assignment_04/./main.ko
+description:    USB Keyboard Hotplug Module
+author:         Cecile Duffaut
+alias:          usb:v*p*d*dc*dsc*dp*ic03isc01ip01in*
+
+2. Chargement du module:
+
+3. Vérification que le driver USB est enregistré:
+main                   12288  0
+[ 2314.658654] USB keyboard driver unregistered
+[ 2549.526009] usbcore: registered new interface driver usb_keyboard_hello
+[ 2549.526040] USB keyboard driver registered
+
+4. Vérification des périphériques USB (clavier):
+      bInterfaceProtocol      1 Keyboard
+      iInterface              0 
+        HID Device Descriptor:
+          bLength                 9
+          bDescriptorType        33
+          bcdHID               1.11
+
+5. Déchargement du module:
+[ 2550.575344] usbcore: deregistering interface driver usb_keyboard_hello
+[ 2550.575384] USB keyboard driver unregistered
+
+=== Test terminé avec succès ===

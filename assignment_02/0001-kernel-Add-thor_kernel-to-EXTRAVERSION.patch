@@ -1,0 +1,33 @@
+From dfa8534fef1e26ea659ecea6ede8557dfb323f93 Mon Sep 17 00:00:00 2001
+From: cduffaut <cecileduffaut21@gmail.com>
+Date: Sun, 19 Oct 2025 14:27:46 +0000
+Subject: [PATCH] kernel: Add thor_kernel to EXTRAVERSION
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Modify EXTRAVERSION in Makefile to append '-thor_kernel' suffix
+to the kernel version string for identification purposes.
+
+Signed-off-by: Cécile <cduffaut>
+Signed-off-by: cduffaut <cecileduffaut21@gmail.com>
+---
+ Makefile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Makefile b/Makefile
+index 17cfa11ca716..093590c0c0de 100644
+--- a/Makefile
++++ b/Makefile
+@@ -2,7 +2,7 @@
+ VERSION = 6
+ PATCHLEVEL = 18
+ SUBLEVEL = 0
+-EXTRAVERSION = -rc1
++EXTRAVERSION = -rc1-thor_kernel
+ NAME = Baby Opossum Posse
+ 
+ # *DOCUMENTATION*
+-- 
+2.43.0
+
